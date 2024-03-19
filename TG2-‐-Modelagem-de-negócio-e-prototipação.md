@@ -1,1 +1,6 @@
 ![image](https://github.com/pedrogabriel999/Projeto-Desenvolvimento-De-Sistemas-II-3-Semestre/assets/163173025/eddde5b0-e264-4d1a-819d-0169eacca636)
+-> Descrição da modelagem:
+A modelagem foi realizada de forma a capturar as entidades, atributos e relacionamentos essenciais para o sistema de reserva de salas de estudo, combinando diagrama de entidade-relacionamento (DER) e diagrama de classes UML.
+Os atributos foram definidos de acordo com as informações necessárias para cada entidade, como identificação única (CPF), informações descritivas (nome, capacidade, número, etc.) e informações de estado (status e disponibilidade).
+Os relacionamentos entre as entidades foram estabelecidos de forma a refletir as associações entre os objetos no sistema. Por exemplo, a relação entre Usuários e Reservas representa o fato de que um usuário pode fazer várias reservas, enquanto a relação entre Salas de Estudo e Reservas indica que uma sala pode ter várias reservas associadas a ela.
+Essa abordagem de modelagem permite uma compreensão clara das entidades envolvidas no sistema, seus atributos e relacionamentos, facilitando o desenvolvimento e a implementação do sistema de reserva de salas de estudo.
