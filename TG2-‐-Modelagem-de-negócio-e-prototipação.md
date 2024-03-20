@@ -7,4 +7,7 @@ Essa abordagem de modelagem permite uma compreensão clara das entidades envolvi
 
 Wireframe:
 ![image](https://github.com/pedrogabriel999/Projeto-Desenvolvimento-De-Sistemas-II-3-Semestre/assets/142851938/4fac0cff-f6db-4cb5-b583-1f93c6c1dcf8)
-
+Barra de pesquisar: auxilia o usuário a fazer pesquisa pelo número da sala ou prédio.
+Minhas reservas: gerencie suas reservas, cancele ou altere a data ou horário de agendamento.
+Filtro de pesquisa: Facilita sua busca ao filtar data, horário ou localização de salas disponiveis.
+Salas disponiveis: Saiba quais salas estão disponiveis em tempo real. 
