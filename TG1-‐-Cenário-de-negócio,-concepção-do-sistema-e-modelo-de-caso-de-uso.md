@@ -19,7 +19,7 @@
   - Segurança e privacidade dos dados dos usuários.
 
 
-Casos de uso:
+Casos de uso simplificados:
 
 
 1.	Visualizar Salas Disponíveis:
