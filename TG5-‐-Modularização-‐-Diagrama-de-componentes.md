@@ -1,4 +1,4 @@
-![image](https://github.com/pedrogabriel999/Projeto-Desenvolvimento-De-Sistemas-II-3-Semestre/assets/163173025/f7f64eff-9a23-4228-b3cf-7742c5744cbd)
+![image](https://github.com/pedrogabriel999/Projeto-Desenvolvimento-De-Sistemas-II-3-Semestre/assets/163173025/dda7189a-ea52-4f3a-a4e4-535742efe4e0)
 # Descrição dos Componentes 
 
 **Interface Web**
