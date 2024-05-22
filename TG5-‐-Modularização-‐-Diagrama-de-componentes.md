@@ -1,12 +1,12 @@
 ![image](https://github.com/pedrogabriel999/Projeto-Desenvolvimento-De-Sistemas-II-3-Semestre/assets/163173025/f7f64eff-9a23-4228-b3cf-7742c5744cbd)
 Descrição dos Componentes 
-** Interface Web**
+**Interface Web**
    - **Descrição**: Este componente é responsável pela interação com o usuário final. Ele oferece a interface gráfica para que os usuários possam fazer login, visualizar a disponibilidade das salas, fazer reservas e gerenciar suas reservas.
    - **Conexões**: 
      - **Autenticador**: Para autenticar usuários.
      - **Gerenciador de Reservas**: Para enviar e receber dados sobre reservas.
 
-** Autenticador **
+**Autenticador**
    - **Descrição**: Responsável pela autenticação e autorização dos usuários. Ele garante que apenas usuários autenticados possam acessar determinadas funcionalidades do sistema.
    - **Conexões**:
      - **Interface Web**: Para autenticar os usuários quando eles fazem login.
